@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "source": ".",
+    "site": "demo12-wjt",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "frameworksBackend": {
+      "region": "asia-east1"
+    }
+  }
+}
